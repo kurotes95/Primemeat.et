@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Processed meat — Prime Meat PLC</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* small enhancements without custom build */
+    .container-xl{max-width:1100px}
+    .prose p{margin:0.75rem 0}
+    .prose ul{margin:0.75rem 0; padding-left:1.2rem}
+    .prose li{margin:0.25rem 0}
+  </style>
+</head>
+<body class="bg-white text-slate-900">
+<header class="sticky top-0 z-50 bg-white/90 backdrop-blur border-b border-slate-200">
+  <div class="mx-auto container-xl px-4 py-3 flex items-center justify-between">
+    <a href="index.html" class="flex items-center gap-2">
+      <div class="h-9 w-9 rounded-xl bg-slate-900"></div>
+      <div class="leading-tight">
+        <div class="font-semibold">Prime Meat</div>
+        <div class="text-xs text-slate-500">PLC</div>
+      </div>
+    </a>
+
+    <button id="menuBtn" class="md:hidden inline-flex items-center justify-center h-10 w-10 rounded-xl border border-slate-200">
+      <span class="sr-only">Open menu</span>
+      <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+      </svg>
+    </button>
+
+    <nav class="hidden md:flex items-center gap-6 text-sm">
+      <a class="hover:text-slate-700" href="about.html">About</a>
+      <a class="hover:text-slate-700" href="products.html">Products</a>
+      <a class="hover:text-slate-700" href="clients.html">Clients</a>
+      <a class="hover:text-slate-700" href="where-to-buy.html">Where to buy</a>
+      <a class="hover:text-slate-700" href="recipes.html">Recipes</a>
+      <a class="hover:text-slate-700" href="contact.html">Contact</a>
+      <a class="inline-flex items-center justify-center px-4 py-2 rounded-xl bg-slate-900 text-white hover:bg-slate-800" href="contact.html#sales">Contact sales</a>
+    </nav>
+  </div>
+
+  <div id="mobileNav" class="md:hidden hidden border-t border-slate-200">
+    <div class="mx-auto container-xl px-4 py-3 grid gap-3 text-sm">
+      <a class="py-1" href="about.html">About</a>
+      <a class="py-1" href="products.html">Products</a>
+      <a class="py-1" href="clients.html">Clients</a>
+      <a class="py-1" href="where-to-buy.html">Where to buy</a>
+      <a class="py-1" href="recipes.html">Recipes</a>
+      <a class="py-1" href="contact.html">Contact</a>
+      <a class="mt-2 inline-flex items-center justify-center px-4 py-2 rounded-xl bg-slate-900 text-white" href="contact.html#sales">Contact sales</a>
+    </div>
+  </div>
+</header>
+
+<main class="mx-auto container-xl px-4 py-12">
+  <div class="max-w-3xl">
+    <h1 class="text-4xl font-semibold tracking-tight">Processed meat</h1>
+    <p class="mt-4 text-slate-600 text-lg">Ready-to-serve products with consistent flavor and quality.</p>
+  </div>
+
+  <section class="mt-10 grid gap-4 md:grid-cols-2">
+    <a href="processed-beef.html" class="group rounded-3xl border border-slate-200 p-8 hover:shadow-sm transition bg-white">
+      <div class="flex items-center justify-between">
+        <div class="text-xl font-semibold">Beef processed products</div>
+        <div class="text-slate-400 group-hover:text-slate-700">→</div>
+      </div>
+      <p class="mt-3 text-slate-600">Mortadella, smoked sausage, bacon, salami, sausage.</p>
+    </a>
+
+    <div class="rounded-3xl border border-dashed border-slate-300 p-8 bg-white">
+      <div class="text-xl font-semibold">Pork processed products</div>
+      <p class="mt-3 text-slate-600">Placeholder — add product list when available.</p>
+    </div>
+  </section>
+</main>
+<footer class="border-t border-slate-200 mt-16">
+  <div class="mx-auto container-xl px-4 py-10 grid gap-8 md:grid-cols-3">
+    <div>
+      <div class="font-semibold text-lg">Prime Meat PLC</div>
+      <div class="text-sm text-slate-600 mt-2">
+        Premium meat products for households, retail, and hospitality in Ethiopia.
+      </div>
+    </div>
+    <div class="text-sm">
+      <div class="font-semibold">Quick links</div>
+      <ul class="mt-2 grid gap-1 text-slate-600">
+        <li><a class="hover:text-slate-900" href="products.html">Products</a></li>
+        <li><a class="hover:text-slate-900" href="about.html">About</a></li>
+        <li><a class="hover:text-slate-900" href="where-to-buy.html">Where to buy</a></li>
+        <li><a class="hover:text-slate-900" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="text-sm">
+      <div class="font-semibold">Contact</div>
+      <div class="mt-2 text-slate-600">
+        <div><span class="text-slate-900">Sales:</span> sales@primemeat-et.com</div>
+        <div class="mt-1"><span class="text-slate-900">Phone:</span> +251 (placeholder)</div>
+        <div class="mt-1"><span class="text-slate-900">Address:</span> Addis Ababa, Ethiopia (placeholder)</div>
+      </div>
+    </div>
+  </div>
+  <div class="px-4 py-6 text-xs text-slate-500 text-center border-t border-slate-200">
+    © <span id="year"></span> Prime Meat PLC. All rights reserved.
+  </div>
+</footer>
+
+<script>
+  const btn = document.getElementById('menuBtn');
+  const nav = document.getElementById('mobileNav');
+  if (btn && nav) btn.addEventListener('click', ()=> nav.classList.toggle('hidden'));
+  const y = document.getElementById('year'); if (y) y.textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
